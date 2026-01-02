@@ -1,0 +1,72 @@
+{
+  "patient": {
+    "id": "678",
+    "blood_sugar": 89.0,
+    "bp_systolic": 100.0,
+    "bp_diastolic": 100.0,
+    "bmi": 17.0
+  },
+  "timestamp": "20260102_113605",
+  "diagnoses": [
+    {
+      "disease": "Diabetes",
+      "risk_percentage": 0,
+      "risk_category": "Low",
+      "blood_sugar": 89.0,
+      "bmi": 17.0,
+      "fuzzy_values": {
+        "blood_sugar": {
+          "low": 0.36666666666666664,
+          "normal": 0.0,
+          "high": 0.0,
+          "very_high": 0.0
+        },
+        "bmi": {
+          "underweight": 0.42857142857142855,
+          "normal": 0.0,
+          "overweight": 0.0,
+          "obese": 0.0
+        },
+        "risk_levels": {
+          "very_high": 0.0,
+          "high": 0.0,
+          "medium": 0.0,
+          "low": 0.0
+        }
+      }
+    },
+    {
+      "disease": "Hypertension",
+      "risk_percentage": 90.0,
+      "risk_category": "Very High",
+      "bp_systolic": 100.0,
+      "bp_diastolic": 100.0,
+      "bmi": 17.0,
+      "fuzzy_values": {
+        "bp_systolic": {
+          "low": 0.5,
+          "normal": 0.0,
+          "high": 0.0,
+          "very_high": 0.0
+        },
+        "bp_diastolic": {
+          "low": 0.0,
+          "normal": 0.0,
+          "high": 0.0,
+          "very_high": 0.3333333333333333
+        },
+        "bmi": {
+          "underweight": 0.42857142857142855,
+          "normal": 0.0,
+          "overweight": 0.0,
+          "obese": 0.0
+        },
+        "risk_levels": {
+          "very_high": 0.3333333333333333,
+          "high": 0.0,
+          "low": 0.0
+        }
+      }
+    }
+  ]
+}
